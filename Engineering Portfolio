@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerardo | Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HERO / BANNER -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Gerardo</h1>
+      <h2>Mechanical Engineering • UC Berkeley</h2>
+
+      <div class="hero-buttons">
+        <a href="resume.pdf" class="btn primary">Resume</a>
+        <a href="projects.html" class="btn secondary">Example Work</a>
+        <a href="coursework.html" class="btn secondary">Coursework & Grades</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTERNSHIP LOGOS -->
+  <section class="internships">
+    <h3>Companies I've Worked With</h3>
+    <div class="logo-row">
+      <img src="company1.png" alt="Company 1">
+      <img src="company2.png" alt="Company 2">
+      <img src="company3.png" alt="Company 3">
+    </div>
+  </section>
+
+</body>
+</html>
